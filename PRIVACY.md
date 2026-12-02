@@ -1,60 +1,20 @@
-# Privacy Policy
-
-**Last updated: May 17, 2026**
-
-**Short version:** We collect nothing. No servers, no accounts, no analytics. Everything stays on your device.
-
----
-
-## 1. Information We Collect
-
-We collect **no personal information**. AWAKE does not create accounts, send data to any server, or use analytics, crash reporting, or advertising frameworks.
-
-## 2. Local Data Only
-
-The App stores the following **only on your device**:
-
-- Alarm settings (interval, message, sound, etc.)
-- A short local log of recent alarm activity (max ~100 entries)
-- Reference to any custom sound file you selected
-- Tutorial completion flag
-
-This data is deleted when you uninstall the App.
-
-## 3. Permissions
-
-- Notifications
-- Background audio
-- Access to one user-selected audio file (custom sounds only)
-
-We never access your photos, microphone, location, contacts, camera, or other sensitive data.
-
-## 4. Third-Party Services
-
-None. The App uses open-source libraries (React Native / Expo), but none transmit your data in normal operation. Any system-level data Apple collects is governed by Apple's privacy policy.
-
-## 5. Children
-
-AWAKE is not directed to children under 13. We do not knowingly collect data from children (and collect none from anyone).
-
-## 6. Your Rights
-
-- Revoke permissions anytime in iOS Settings.
-- Clear local data via in-app options or by deleting the App.
-- Stop using the App anytime.
-
-## 7. Security
-
-Since no data leaves your device, security depends on your device's protection (keep iOS updated and use a passcode/Face ID).
-
-## 8. Changes
-
-If we ever add features that collect data, we will update this Policy and require opt-in. The "Last updated" date will change accordingly.
-
-## 9. Legal Requirements
-
-We may disclose information if required to do so by law or in response to valid requests by public authorities. However, since we do not collect or store user data, we generally have no data to provide.
-
-## 10. Contact
-
-**TheZionsellers@icloud.com**
+Privacy Policy
+Last updated December 1, 2026
+The short version
+AWAKE does not collect, sell, or share any personal information. Everything the app stores stays on your device. There are no accounts, no ads, no analytics, and no tracking.
+What stays on your device
+Your settings (interval, alert text, alarm options), your check-in history, and whether you have seen the tutorial are saved only on your phone. They are never sent to us or anyone else.
+If you choose a custom sound, the app keeps a copy of that audio file on your device so it can play it. The file is not uploaded anywhere.
+Deleting the app removes all of this data. You can also clear your history at any time in the History screen.
+Notifications
+AWAKE uses local notifications that are scheduled and delivered by your phone. They are not sent through any server, and no notification content leaves your device.
+Motion sensor
+If you turn on "Shake to dismiss," the app reads your phone's motion sensor only while an alert is on screen, to detect a shake. This data is used instantly and is never stored or shared.
+Third parties
+AWAKE does not include third-party analytics, advertising, or tracking tools, and does not share data with third parties. Apple may collect data under its own privacy policy when you download apps from the App Store; that is outside our control.
+Children
+AWAKE does not knowingly collect any information from anyone, including children under 13.
+Changes
+If this policy changes, we will update the "Last updated" date above. Because the app does not collect data, any change is unlikely to affect you.
+Contact
+Questions about privacy: TheZionsellers@icloud.com
